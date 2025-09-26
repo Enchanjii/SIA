@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davao House & Lot Deals - Your Gateway to Affordable Homes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #ffffff;
+        }
+        .hero-section {
+            background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .hero-overlay {
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        .property-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .property-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Hero Section -->
+    <header class="hero-section text-white">
+        <div class="hero-overlay">
+            <!-- Navigation -->
+            <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+                    <div class="flex items-center space-x-4">
+                     <a href="index.html" class="rounded-full">
+                        <img src="Logo.png" alt="Davao House & Lot Deals logo" class="w-[10.5rem] h-[10.5rem] rounded-full bg-gray-300 ring-2 ring-gray-700/40 p-1 object-contain" />
+                    </a>
+                    <div class="hidden md:flex items-center space-x-6">
+                        <a href="index.html" class="hover:text-gray-300">Home</a>
+                        <a href="#about" class="hover:text-gray-300">About Us</a>
+                        <a href="#properties" class="hover:text-gray-300">Properties</a>
+                        <a href="#contact" class="hover:text-gray-300">Contact Us</a>
+                        <form id="siteSearchForm" class="relative" autocomplete="off">
+                            <input id="siteSearchInput" type="text" placeholder="Search properties..." class="pl-4 pr-10 py-2 rounded-full text-black placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-white/70" autocomplete="off" autocorrect="off" spellcheck="false" />
+                            <button type="submit" class="absolute right-2 top-1/2 -translate-y-1/2 text-gray-700">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <a href="login.html" class="bg-[#8B0000] px-6 py-2 rounded-full font-semibold hover:bg-[#a50000] transition-colors">Log in</a>
+                    <a href="signup.html" class="border-2 border-white px-6 py-2 rounded-full font-semibold hover:bg-white hover:text-black transition-colors">Sign up</a>
+                </div>
+            </nav>
+
+            <!-- Hero Content -->
+            <div class="container mx-auto px-6 pt-24 pb-32">
+                <div class="max-w-4xl">
+                    <h1 class="text-5xl md:text-6xl font-bold mb-4">Davao House &</h1>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6">Lot Deals</h1>
+                    <p class="text-xl mb-8 text-gray-200">Your Gateway to Affordable Homes in Davao City</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#properties" class="bg-[#8B0000] px-8 py-4 rounded-full font-semibold hover:bg-[#a50000] transition-colors text-center">Browse Properties</a>
+                        <a href="signup.html" class="border-2 border-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-black transition-colors text-center">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Why Choose Us?</h2>
+                <p class="text-lg text-gray-600">We make finding your perfect home in Davao simple and affordable</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg text-center">
+                    <div class="bg-[#8B0000] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-home text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Wide Selection</h3>
+                    <p class="text-gray-600">Browse through hundreds of house and lot properties across Davao City, from budget-friendly to luxury options.</p>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg text-center">
+                    <div class="bg-[#8B0000] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-dollar-sign text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Best Prices</h3>
+                    <p class="text-gray-600">We negotiate the best deals for our clients, ensuring you get the most value for your investment.</p>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg text-center">
+                    <div class="bg-[#8B0000] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-handshake text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Expert Support</h3>
+                    <p class="text-gray-600">Our experienced team guides you through every step of the home buying process.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Featured Properties</h2>
+                <p class="text-lg text-gray-600">Discover our most popular house and lot deals in Davao</p>
+            </div>
+
+            <!-- Sort & Filter Controls -->
+            <div class="flex flex-col gap-4 mb-8">
+                <div class="flex items-center justify-between gap-4">
+                    <div class="inline-block relative w-64">
+                         <select id="sortSelect" class="block appearance-none w-full bg-[#8B0000] text-white border-0 py-3 px-4 pr-8 rounded-lg leading-tight focus:outline-none">
+                            <option value="default">Sort by: Default</option>
+                            <option value="priceAsc">Price: Low to High</option>
+                            <option value="priceDesc">Price: High to Low</option>
+                            <option value="newest">Newest</option>
+                        </select>
+                        <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-white">
+                            <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+                        </div>
+                    </div>
+                </div>
+
+            <!-- Filter Panel removed -->
+            </div>
+
+            <!-- Property Listings -->
+            <div id="propertyGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Property Card 1 -->
+                <div class="property-card bg-[#8B0000] rounded-xl p-6 text-white shadow-lg" data-title="Modern Family Home" data-location="Matina" data-beds="3" data-baths="2" data-price="2500000" data-date="2024-03-15">
+                    <div class="bg-gray-300 h-48 w-full rounded-lg mb-4"></div>
+                    <h3 class="text-xl font-semibold mb-2">Modern Family Home</h3>
+                    <p class="text-gray-200 mb-4">3BR, 2BA • 120 sqm lot</p>
+                    <p class="text-2xl font-bold mb-4">₱2,500,000</p>
+                    <p class="text-sm text-gray-300">Located in Matina, Davao City. Perfect for growing families with nearby schools and amenities.</p>
+                </div>
+                <!-- Property Card 2 -->
+                <div class="property-card bg-[#8B0000] rounded-xl p-6 text-white shadow-lg" data-title="Cozy Starter Home" data-location="Buhangin" data-beds="2" data-baths="1" data-price="1800000" data-date="2024-06-10">
+                    <div class="bg-gray-300 h-48 w-full rounded-lg mb-4"></div>
+                    <h3 class="text-xl font-semibold mb-2">Cozy Starter Home</h3>
+                    <p class="text-gray-200 mb-4">2BR, 1BA • 80 sqm lot</p>
+                    <p class="text-2xl font-bold mb-4">₱1,800,000</p>
+                    <p class="text-sm text-gray-300">Affordable option in Buhangin. Great for young couples or small families starting out.</p>
+                </div>
+                <!-- Property Card 3 -->
+                <div class="property-card bg-[#8B0000] rounded-xl p-6 text-white shadow-lg" data-title="Luxury Villa" data-location="Davao City" data-beds="4" data-baths="3" data-price="5200000" data-date="2024-08-22">
+                    <div class="bg-gray-300 h-48 w-full rounded-lg mb-4"></div>
+                    <h3 class="text-xl font-semibold mb-2">Luxury Villa</h3>
+                    <p class="text-gray-200 mb-4">4BR, 3BA • 200 sqm lot</p>
+                    <p class="text-2xl font-bold mb-4">₱5,200,000</p>
+                    <p class="text-sm text-gray-300">Premium property in Davao City proper. High-end finishes and modern amenities.</p>
+                </div>
+                <!-- Property Card 4 -->
+                <div class="property-card bg-[#8B0000] rounded-xl p-6 text-white shadow-lg" data-title="Investment Property" data-location="Toril" data-beds="3" data-baths="2" data-price="2100000" data-date="2024-02-05">
+                    <div class="bg-gray-300 h-48 w-full rounded-lg mb-4"></div>
+                    <h3 class="text-xl font-semibold mb-2">Investment Property</h3>
+                    <p class="text-gray-200 mb-4">3BR, 2BA • 100 sqm lot</p>
+                    <p class="text-2xl font-bold mb-4">₱2,100,000</p>
+                    <p class="text-sm text-gray-300">Great rental potential in Toril. Near commercial areas and transportation hubs.</p>
+                </div>
+                <!-- Property Card 5 -->
+                <div class="property-card bg-[#8B0000] rounded-xl p-6 text-white shadow-lg" data-title="Garden Home" data-location="Calinan" data-beds="3" data-baths="2" data-price="2800000" data-date="2024-05-01">
+                    <div class="bg-gray-300 h-48 w-full rounded-lg mb-4"></div>
+                    <h3 class="text-xl font-semibold mb-2">Garden Home</h3>
+                    <p class="text-gray-200 mb-4">3BR, 2BA • 150 sqm lot</p>
+                    <p class="text-2xl font-bold mb-4">₱2,800,000</p>
+                    <p class="text-sm text-gray-300">Spacious lot in Calinan. Perfect for those who love gardening and outdoor living.</p>
+                </div>
+                <!-- Property Card 6 -->
+                <div class="property-card bg-[#8B0000] rounded-xl p-6 text-white shadow-lg" data-title="Townhouse Unit" data-location="Mintal" data-beds="2" data-baths="2" data-price="1500000" data-date="2024-09-03">
+                    <div class="bg-gray-300 h-48 w-full rounded-lg mb-4"></div>
+                    <h3 class="text-xl font-semibold mb-2">Townhouse Unit</h3>
+                    <p class="text-gray-200 mb-4">2BR, 2BA • 60 sqm lot</p>
+                    <p class="text-2xl font-bold mb-4">₱1,500,000</p>
+                    <p class="text-sm text-gray-300">Low-maintenance living in Mintal. Ideal for professionals and retirees.</p>
+                </div>
+            </div>
+
+            <p id="noResultsMsg" class="hidden text-center text-gray-500 mt-6">No properties match your search.</p>
+
+            <div class="text-center mt-12">
+                <a href="#" class="bg-[#8B0000] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#a50000] transition-colors">View All Properties</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="py-16 bg-[#8B0000] text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-4">Ready to Find Your Dream Home?</h2>
+            <p class="text-xl mb-8 text-gray-200">Join thousands of satisfied homeowners who found their perfect property with us</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="signup.html" class="bg-white text-[#8B0000] px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors">Create Account</a>
+                <a href="login.html" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-[#8B0000] transition-colors">Sign In</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-8">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Find Properties Near You</h2>
+                <p class="text-lg text-gray-600">Explore our properties across Davao City</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <iframe
+                    title="Davao City Map"
+                    class="w-full h-[600px] border-0"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    src="https://www.google.com/maps?q=Davao%20City&output=embed">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">About Davao House & Lot Deals</h2>
+                    <p class="text-lg text-gray-600 mb-6">We are Davao's premier real estate platform, dedicated to helping families find their perfect home. With over 10 years of experience in the Davao real estate market, we understand the unique needs of our community.</p>
+                    <p class="text-lg text-gray-600 mb-8">Our team of experienced real estate professionals is committed to providing exceptional service, from property search to closing. We believe everyone deserves a place to call home, and we're here to make that dream a reality.</p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-[#8B0000] mb-2">500+</div>
+                            <div class="text-gray-600">Properties Sold</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-[#8B0000] mb-2">1000+</div>
+                            <div class="text-gray-600">Happy Families</div>
+                        </div>
+                    </div>
+                </div>
+                <img src="s.jpg" alt="About our company" class="w-full h-96 object-cover rounded-lg">
+            </div>
+
+                <!-- Our Mission & Philosophy (4 boxes inside one outer box) -->
+                <div class="mt-12 rounded-xl border border-gray-200 overflow-hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-2">
+                        <!-- Mission: red text panel + image -->
+                        <div class="bg-[#8B0000] text-white p-8 flex items-center">
+                            <div>
+                                <h3 class="text-5x2 md:text-4xl font-semibold mb-3 leading-tight">Our Mission</h3>
+                                <p class="text-base md:text-lg leading-relaxed break-words">Making homeownership simple, affordable, and within your reach. We connect families and individuals to the best house and lot deals in Davao City, guided by trust and transparency.</p>
+                            </div>
+                        </div>
+                        <div class="overflow-hidden">
+                            <img src="s.jpg" alt="Team at office" class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Philosophy: image + red text panel -->
+                        <div class="overflow-hidden order-last md:order-none">
+                            <img src="s1.jpg" alt="Clients and team" class="w-full h-full object-cover">
+                        </div>
+                        <div class="bg-[#8B0000] text-white p-8 flex items-center">
+                            <div>
+                                <h3 class="text-5x2 md:text-4xl font-semibold mb-3 leading-tight">Our Philosophy</h3>
+                                <p class="text-base md:text-lg leading-relaxed break-words">A home is more than property—it's where dreams grow. We put people first, offering honest service, real value, and lasting partnerships.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-[#8B0000] text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Davao House & Lot Deals</h3>
+                    <p class="text-sm text-white mb-4">Your trusted partner in finding the perfect home in Davao City.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white hover:text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white hover:text-white"><i class="fas fa-globe"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="text-white hover:text-white">Home</a></li>
+                        <li><a href="#properties" class="text-white hover:text-white">Properties</a></li>
+                        <li><a href="#about" class="text-white hover:text-white">About Us</a></li>
+                        <li><a href="login.html" class="text-white hover:text-white">Login</a></li>
+                        <li><a href="signup.html" class="text-white hover:text-white">Sign Up</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-semibold mb-4">Visit our Office</h4>
+                    <div class="space-y-2 text-sm text-white">
+                        <p><i class="fas fa-map-marker-alt mr-2"></i>Unit G3& G6 Landco Bldg ground floor Bajada, Davao City, Philippines.</p>
+                        <p><i class="fas fa-phone mr-2"></i>0949 345 3229</p>
+                        <p><i class="fas fa-envelope mr-2"></i>info@davaohouseandlot.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-20 pt-20 text-center text-sm text-white">
+                <p>&copy; 2024 Davao House & Lot Deals. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
